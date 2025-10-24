@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scriptly - Project Technologies & Features Documentation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #fff;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        
+        h2 {
+            color: #34495e;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #ecf0f1;
+            font-size: 1.8em;
+        }
+        
+        h3 {
+            color: #3498db;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        h4 {
+            color: #e74c3c;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        strong {
+            color: #2c3e50;
+            font-weight: 600;
+        }
+        
+        code {
+            background: #f8f9fa;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            color: #e74c3c;
+        }
+        
+        pre {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        
+        pre code {
+            background: none;
+            color: inherit;
+            padding: 0;
+        }
+        
+        .highlight {
+            background: #3498db;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+            page-break-inside: avoid;
+        }
+        
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .tech-card {
+            border: 1px solid #bdc3c7;
+            padding: 15px;
+            border-radius: 8px;
+            background: #f8f9fa;
+        }
+        
+        .tech-card h4 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        
+        hr {
+            border: none;
+            height: 2px;
+            background: #ecf0f1;
+            margin: 30px 0;
+        }
+        
+        @media print {
+            body {
+                max-width: none;
+                margin: 0;
+                padding: 15px;
+            }
+            
+            h1, h2, h3 {
+                page-break-after: avoid;
+            }
+            
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+        
+        .toc {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+        
+        .toc h3 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+        
+        .toc ul {
+            margin-left: 0;
+            list-style: none;
+        }
+        
+        .toc li {
+            padding: 5px 0;
+        }
+        
+        .toc a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        .toc a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Scriptly - Project Technologies & Features Documentation</h1>
+
+    <div class="highlight">
+        <p><strong>Scriptly</strong> is a modern, browser-based HTML/CSS/JavaScript playground built with React. It provides a complete development environment with live preview, multi-file support, and advanced code editing features.</p>
+    </div>
+
+    <div class="toc">
+        <h3>Table of Contents</h3>
+        <ul>
+            <li><a href="#core-tech">Core Technologies Stack</a></li>
+            <li><a href="#react">React Implementation Details</a></li>
+            <li><a href="#editor">Code Editor Implementation</a></li>
+            <li><a href="#features">Advanced Features</a></li>
+            <li><a href="#css">CSS Architecture</a></li>
+            <li><a href="#performance">Performance Optimizations</a></li>
+            <li><a href="#accessibility">Accessibility Features</a></li>
+            <li><a href="#security">Security Considerations</a></li>
+            <li><a href="#build">Build & Deployment</a></li>
+            <li><a href="#dependencies">Package Dependencies</a></li>
+            <li><a href="#architecture">Project Architecture</a></li>
+            <li><a href="#achievements">Key Technical Achievements</a></li>
+        </ul>
+    </div>
+
+    <div class="section" id="core-tech">
+        <h2>Core Technologies Stack</h2>
+        
+        <div class="tech-grid">
+            <div class="tech-card">
+                <h4>Frontend Framework</h4>
+                <ul>
+                    <li><strong>React 18.2.0</strong></li>
+                    <li>Modern functional components</li>
+                    <li>React Hooks architecture</li>
+                    <li>Virtual DOM optimization</li>
+                    <li>Component composition patterns</li>
+                </ul>
+            </div>
+            
+            <div class="tech-card">
+                <h4>Programming Languages</h4>
+                <ul>
+                    <li><strong>JavaScript (ES6+)</strong></li>
+                    <li>Arrow functions & destructuring</li>
+                    <li>Template literals & modules</li>
+                    <li>Async/await patterns</li>
+                    <li>Modern array methods</li>
+                </ul>
+            </div>
+            
+            <div class="tech-card">
+                <h4>Markup & Styling</h4>
+                <ul>
+                    <li><strong>HTML5</strong> - Semantic elements</li>
+                    <li><strong>CSS3</strong> - Custom properties</li>
+                    <li>Grid & Flexbox layouts</li>
+                    <li>Advanced animations</li>
+                    <li>Responsive design principles</li>
+                </ul>
+            </div>
+            
+            <div class="tech-card">
+                <h4>Build Tools</h4>
+                <ul>
+                    <li><strong>Create React App 5.0.1</strong></li>
+                    <li>Webpack bundling</li>
+                    <li>Babel transpilation</li>
+                    <li>Hot reloading</li>
+                    <li>Production optimization</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="react">
+        <h2>React Implementation Details</h2>
+        
+        <h3>React Hooks Used</h3>
+        <ul>
+            <li><strong>useState</strong> - Component state management, file storage, UI state, theme preferences</li>
+            <li><strong>useEffect</strong> - DOM manipulation, event listeners, debounced updates, theme application</li>
+            <li><strong>useMemo</strong> - Performance optimization, expensive calculations caching, HTML generation</li>
+            <li><strong>useRef</strong> - DOM references, CodeMirror instances, preventing re-renders</li>
+            <li><strong>useCallback</strong> - Function memoization, event handler optimization</li>
+            <li><strong>useId</strong> - Unique identifier generation, accessibility improvements</li>
+        </ul>
+        
+        <h3>Custom Hooks</h3>
+        <div class="tech-card">
+            <h4>useLocalStorage Hook</h4>
+            <ul>
+                <li>Persistent state management</li>
+                <li>Browser storage integration</li>
+                <li>Error handling for storage failures</li>
+                <li>Function updater support</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section" id="editor">
+        <h2>Code Editor Implementation</h2>
+        
+        <h3>CodeMirror 6 Integration</h3>
+        <ul>
+            <li><code>@codemirror/state</code> - State management for editor</li>
+            <li><code>@codemirror/view</code> - Editor view and interactions</li>
+            <li><code>@codemirror/commands</code> - Editor commands and keybindings</li>
+            <li><code>@codemirror/language</code> - Language support and highlighting</li>
+            <li><code>@codemirror/autocomplete</code> - Auto-completion features</li>
+        </ul>
+        
+        <h3>Language Support</h3>
+        <ul>
+            <li><code>@codemirror/lang-html</code> - HTML syntax highlighting</li>
+            <li><code>@codemirror/lang-css</code> - CSS syntax highlighting</li>
+            <li><code>@codemirror/lang-javascript</code> - JavaScript syntax highlighting</li>
+        </ul>
+        
+        <h3>Editor Features</h3>
+        <div class="tech-grid">
+            <div class="tech-card">
+                <h4>Syntax Highlighting</h4>
+                <ul>
+                    <li>Language-specific color schemes</li>
+                    <li>Custom highlighting rules</li>
+                    <li>Token-based parsing</li>
+                </ul>
+            </div>
+            
+            <div class="tech-card">
+                <h4>Auto-completion</h4>
+                <ul>
+                    <li>Bracket matching and closing</li>
+                    <li>HTML tag auto-closing</li>
+                    <li>Context-aware suggestions</li>
+                </ul>
+            </div>
+            
+            <div class="tech-card">
+                <h4>Code Editing</h4>
+                <ul>
+                    <li>Multi-cursor support</li>
+                    <li>Find and replace</li>
+                    <li>Code folding</li>
+                    <li>Line wrapping</li>
+                </ul>
+            </div>
+            
+            <div class="tech-card">
+                <h4>Emmet Integration</h4>
+                <ul>
+                    <li>HTML abbreviation expansion</li>
+                    <li>CSS property shortcuts</li>
+                    <li>Productivity enhancements</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="features">
+        <h2>Advanced Features</h2>
+        
+        <h3>Multi-File System</h3>
+        <ul>
+            <li><strong>Tabbed Interface</strong> - Multiple files per language type</li>
+            <li><strong>File Management</strong> - Unique ID generation, name collision prevention</li>
+            <li><strong>State Persistence</strong> - Dynamic file naming and preservation</li>
+        </ul>
+        
+        <h3>Live Preview System</h3>
+        <ul>
+            <li><strong>Sandboxed Iframe</strong> - Security isolation, real-time updates</li>
+            <li><strong>Debounced Updates</strong> - 350ms delay optimization for performance</li>
+            <li><strong>Error Handling</strong> - Safe script execution with error display</li>
+        </ul>
+        
+        <h3>Theme System</h3>
+        <ul>
+            <li><strong>Dynamic Theming</strong> - Light and dark modes with CSS custom properties</li>
+            <li><strong>Ripple Animation</strong> - Smooth theme toggle effects using CSS clip-path</li>
+            <li><strong>System Preferences</strong> - Reduced motion support</li>
+        </ul>
+        
+        <h3>Additional Features</h3>
+        <ul>
+            <li><strong>Command Palette</strong> - Quick actions with keyboard shortcuts (Cmd/Ctrl+K)</li>
+            <li><strong>Code Formatting</strong> - Prettier integration for HTML/CSS/JavaScript</li>
+            <li><strong>localStorage Integration</strong> - Code and preferences persistence</li>
+        </ul>
+    </div>
+
+    <div class="section" id="css">
+        <h2>CSS Architecture</h2>
+        
+        <h3>Design System</h3>
+        <ul>
+            <li><strong>CSS Custom Properties</strong> - Consistent color palette and spacing</li>
+            <li><strong>CSS Grid</strong> - Editor layout management and responsive breakpoints</li>
+            <li><strong>Flexbox</strong> - Component alignment and navigation layout</li>
+        </ul>
+        
+        <h3>Responsive Design</h3>
+        <ul>
+            <li><strong>Mobile-First Approach</strong> - Progressive enhancement</li>
+            <li><strong>Adaptive Layouts</strong> - Screen size detection and reconfiguration</li>
+            <li><strong>Touch-Friendly Interfaces</strong> - Optimized for mobile devices</li>
+        </ul>
+        
+        <h3>Advanced Styling</h3>
+        <ul>
+            <li><strong>Animations & Transitions</strong> - Smooth state changes and loading indicators</li>
+            <li><strong>Frosted Glass Effects</strong> - Modern UI aesthetics with backdrop filters</li>
+        </ul>
+    </div>
+
+    <div class="section" id="performance">
+        <h2>Performance Optimizations</h2>
+        
+        <h3>React Optimizations</h3>
+        <ul>
+            <li><strong>Component Memoization</strong> - Preventing unnecessary re-renders</li>
+            <li><strong>Code Splitting</strong> - Dynamic imports and lazy loading</li>
+            <li><strong>State Update Optimization</strong> - Efficient state management</li>
+        </ul>
+        
+        <h3>Editor Performance</h3>
+        <ul>
+            <li><strong>Debounced Operations</strong> - Preview updates, save operations</li>
+            <li><strong>Virtual Scrolling</strong> - Large file handling and memory management</li>
+            <li><strong>Resource Management</strong> - Memory leak prevention</li>
+        </ul>
+    </div>
+
+    <div class="section" id="accessibility">
+        <h2>Accessibility Features</h2>
+        
+        <ul>
+            <li><strong>Keyboard Navigation</strong> - Full keyboard support and focus management</li>
+            <li><strong>Screen Reader Support</strong> - ARIA implementation and proper labeling</li>
+            <li><strong>Visual Accessibility</strong> - High contrast support and focus indicators</li>
+        </ul>
+    </div>
+
+    <div class="section" id="security">
+        <h2>Security Considerations</h2>
+        
+        <ul>
+            <li><strong>Iframe Sandboxing</strong> - Script isolation and DOM separation</li>
+            <li><strong>Error Handling</strong> - Runtime error catching and safe display</li>
+            <li><strong>Data Protection</strong> - XSS prevention and safe serialization</li>
+        </ul>
+    </div>
+
+    <div class="section" id="dependencies">
+        <h2>Package Dependencies</h2>
+        
+        <h3>Core Dependencies</h3>
+        <pre><code>{
+  "react": "^18.2.0",
+  "react-dom": "^18.2.0",
+  "react-scripts": "5.0.1"
+}</code></pre>
+        
+        <h3>CodeMirror Ecosystem</h3>
+        <pre><code>{
+  "@codemirror/autocomplete": "^6.16.2",
+  "@codemirror/commands": "^6.3.3",
+  "@codemirror/lang-css": "^6.2.1",
+  "@codemirror/lang-html": "^6.4.8",
+  "@codemirror/lang-javascript": "^6.2.2",
+  "@codemirror/language": "^6.10.3",
+  "@codemirror/state": "^6.4.1",
+  "@codemirror/view": "^6.24.0",
+  "codemirror": "^6.0.1"
+}</code></pre>
+        
+        <h3>Code Formatting</h3>
+        <pre><code>{
+  "prettier": "^3.3.3"
+}</code></pre>
+    </div>
+
+    <div class="section" id="architecture">
+        <h2>Project Architecture</h2>
+        
+        <h3>Component Structure</h3>
+        <pre><code>src/
+├── components/
+│   ├── EditorPane.jsx          # Individual code editor
+│   ├── MultiFileEditor.jsx     # Multi-file tab interface
+│   ├── PreviewPane.jsx         # Live preview iframe
+│   ├── Navbar.jsx              # Top navigation bar
+│   ├── CommandPalette.jsx      # Quick actions menu
+│   └── Footer.jsx              # Footer component
+├── hooks/
+│   └── useLocalStorage.js      # Persistent state hook
+├── styles/
+│   └── main.css                # Global styles and themes
+├── utils/
+│   └── format.js               # Code formatting utilities
+├── App.jsx                     # Main application component
+└── index.jsx                   # React application entry point</code></pre>
+        
+        <h3>State Management Pattern</h3>
+        <ul>
+            <li><strong>Lifted State Architecture</strong> - Centralized state in App.jsx</li>
+            <li><strong>Props Drilling</strong> - Component communication pattern</li>
+            <li><strong>Custom Hooks</strong> - Shared logic abstraction</li>
+        </ul>
+    </div>
+
+    <div class="section" id="achievements">
+        <h2>Key Technical Achievements</h2>
+        
+        <h3>Innovation Points</h3>
+        <ol>
+            <li><strong>Multi-Language Playground</strong> - Simultaneous HTML/CSS/JS editing</li>
+            <li><strong>Live Preview System</strong> - Real-time code execution</li>
+            <li><strong>Advanced Theme System</strong> - Smooth animated transitions</li>
+            <li><strong>Multi-File Support</strong> - Professional IDE-like experience</li>
+            <li><strong>Persistent State</strong> - Work preservation across sessions</li>
+        </ol>
+        
+        <h3>Problem-Solving Features</h3>
+        <ol>
+            <li><strong>Debounced Updates</strong> - Performance optimization</li>
+            <li><strong>Error Boundaries</strong> - Graceful error handling</li>
+            <li><strong>Responsive Design</strong> - Multi-device compatibility</li>
+            <li><strong>Accessibility</strong> - Inclusive user experience</li>
+            <li><strong>Security</strong> - Safe code execution environment</li>
+        </ol>
+        
+        <h3>Learning Outcomes</h3>
+        <div class="tech-grid">
+            <div class="tech-card">
+                <h4>React Expertise</h4>
+                <ul>
+                    <li>Modern React patterns</li>
+                    <li>Custom hooks development</li>
+                    <li>Performance optimization</li>
+                    <li>State management strategies</li>
+                </ul>
+            </div>
+            
+            <div class="tech-card">
+                <h4>Frontend Skills</h4>
+                <ul>
+                    <li>Advanced CSS techniques</li>
+                    <li>Responsive design</li>
+                    <li>JavaScript ES6+ proficiency</li>
+                    <li>Browser compatibility</li>
+                </ul>
+            </div>
+            
+            <div class="tech-card">
+                <h4>Software Architecture</h4>
+                <ul>
+                    <li>Component-based architecture</li>
+                    <li>Separation of concerns</li>
+                    <li>Code organization principles</li>
+                    <li>Maintainable practices</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+    
+    <div class="highlight">
+        <p><em>This document serves as a comprehensive technical overview of the Scriptly project, demonstrating proficiency in modern frontend development technologies and best practices. Perfect for showcasing advanced React development skills and modern web development expertise.</em></p>
+    </div>
+
+    <footer style="margin-top: 40px; text-align: center; color: #7f8c8d; font-size: 0.9em;">
+        <p>Generated on: <script>document.write(new Date().toLocaleDateString())</script></p>
+        <p>Scriptly - HTML/CSS/JavaScript Playground Project</p>
+    </footer>
+</body>
+</html>
