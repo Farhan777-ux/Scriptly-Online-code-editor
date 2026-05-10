@@ -7,11 +7,11 @@ import useLocalStorage from "./hooks/useLocalStorage";
 import CommandPalette from "./components/CommandPalette.jsx";
 
 // Default snippets: body-only HTML; global CSS and JS, just like typical playgrounds.
-const DEFAULT_HTML = `\n<div class=\"container\">\n  <h1>Scriptly</h1>\n  <p>Start typing in the editors above. The preview updates automatically.</p>\n  <button id=\"btn\">Click me</button>\n</div>`;
+const DEFAULT_HTML = `\n<div class=\"container\">\n  <h1>Code fusion</h1>\n  <p>Start typing in the editors above. The preview updates automatically.</p>\n  <button id=\"btn\">Click me</button>\n</div>`;
 
 const DEFAULT_CSS = `:root {\n  --accent: #4f46e5;\n}\nbody {\n  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, \"Apple Color Emoji\", \"Segoe UI Emoji\";\n  margin: 0;\n}\n.container {\n  padding: 2rem;\n}\n#btn {\n  background: var(--accent);\n  color: white;\n  border: 0;\n  padding: 0.6rem 1rem;\n  border-radius: 0.5rem;\n}`;
 
-const DEFAULT_JS = `const btn = document.getElementById('btn');\nif (btn) {\n  btn.addEventListener('click', () => {\n    alert('Hello from Scriptly!');\n  });\n}`;
+const DEFAULT_JS = `const btn = document.getElementById('btn');\nif (btn) {\n  btn.addEventListener('click', () => {\n    alert('Hello from Code fusion!');\n  });\n}`;
 
 export default function App() {
   // Persist user code locally so refreshes don't lose work.

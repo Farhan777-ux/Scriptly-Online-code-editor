@@ -7,10 +7,10 @@ export default function Footer() {
       <div className="footer-inner">
         <div className="footer-brand">
           <span className="footer-logo" aria-hidden="true">{"</>"}</span>
-          <span className="footer-title">Scriptly</span>
+          <span className="footer-title">Code fusion</span>
         </div>
         <div className="footer-meta">
-          <span>© {year} Scriptly</span>
+          <span>© {year} Code fusion</span>
           <span className="dot" aria-hidden="true">•</span>
           <span>All in-browser. No servers.</span>
         </div>
